@@ -16,3 +16,17 @@ yarn dev
 ó
 npm run dev
 ```
+
+Para generar una build de producción:
+```
+yarn build
+ó
+npm run build
+```
+
+Para previsualizar la build localmente:
+```
+yarn preview
+ó
+npm run preview
+```
